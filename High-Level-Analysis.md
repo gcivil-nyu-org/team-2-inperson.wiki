@@ -1,9 +1,8 @@
-# Context Flow Diagram[](https://github.com/gcivil-nyu-org/team-2-inperson/wiki/High-Level-Analysis#context-flow-diagram)
+# Context Flow Diagram
 
 ![high-level-diagram2](https://user-images.githubusercontent.com/13296034/192386883-e288955f-1962-4684-a06b-b307903aaf42.png)
 
-# Personas, Epics, and Selected Stories[](https://github.com/gcivil-nyu-org/team-2-inperson/wiki/High-Level-Analysis#personas-epics-and-selected-stories)
-
+# Personas, Epics, and Selected Stories
 ##  Personas
 ### Parent (or Guardian)
 
