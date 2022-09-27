@@ -73,7 +73,7 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
 
 <table>
     <tr><td>ID</td><td>Persona</td><td colspan="2" align="center">Need</td><td>So...</td></tr>
-    <tr><td>1</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
+    <tr><td>#4</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     select candidate High Schools for me</b></td><td>
     so that I always have choices, whether I know what to search for or not</td>
     </tr>
