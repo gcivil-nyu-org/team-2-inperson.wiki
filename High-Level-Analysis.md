@@ -76,15 +76,15 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
     select candidate High Schools for me</b></td><td>
     so that I always have choices, whether I know what to search for or not</td>
     </tr>
-    <tr><td>2</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
+    <tr><td><a href="https://github.com/gcivil-nyu-org/team-2-inperson/issues/12">#12</a></td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     let me choose a subset of High School features/dimensions</b></td><td>
     so that my simplified view shows me what I'm interested in</td>
     </tr>
-    <tr><td>3</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
+    <tr><td><a href="https://github.com/gcivil-nyu-org/team-2-inperson/issues/11">#11</a></td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     provide a simple view of each High School</b></td><td>
     so I can make quick judgements</td>
     </tr>
-    <tr><td>4</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
+    <tr><td><a href="https://github.com/gcivil-nyu-org/team-2-inperson/issues/13">#13</a></td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     provide a detailed view of each High School</b></td><td>
     so that I can break ties more easily</td>
     </tr>
