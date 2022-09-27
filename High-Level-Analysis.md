@@ -97,7 +97,7 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
     <tr><td>1</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     let me categorize candidate High Schools into lists</b></td><td>
     so that I can better organize the schools that I'm interested in</td>
-    </tr><tr><td><a href="https://github.com/gcivil-nyu-org/team-2-inperson/issues/2">#2</a></td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
+    </tr><tr><td><a href="https://github.com/gcivil-nyu-org/team-2-inperson/issues/6">#6</a></td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     let me manage the name/icons/colors of these lists</b></td><td>
     so that I can visually identify which list is for which purpose</td>
     </tr><tr><td><a href="https://github.com/gcivil-nyu-org/team-2-inperson/issues/52">#52</a></td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
