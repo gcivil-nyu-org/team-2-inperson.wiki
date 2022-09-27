@@ -88,9 +88,7 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
     provide a detailed view of each High School</b></td><td>
     so that I can break ties more easily</td>
     </tr>
-    <tr><td><a href="https://github.com/gcivil-nyu-org/team-2-inperson/issues/52">#52</a></td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
-    share my preferred schools to my parent/child</b></td><td>
-    my selections will appear among their school recommendations so we have a better chance of a "match"</td>
+    <tr><td><a href="https://github.com/gcivil-nyu-org/team-2-inperson/issues/52">#52</a></td><td> As a student/parent,</td><td>I want Shortlist to</td>
 </table>
 
 ### **(Parent & Student)** Categorize recommended High Schools as "rejected," "shortlist1," "shortlist2," "shortlist3"
@@ -104,7 +102,9 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
     <tr><td>2</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     let me manage the name/icons/colors of these lists</b></td><td>
     so that I can visually identify which list is for which purpose</td>
-    </tr>
+    </tr><td><b>
+    share my preferred schools to my parent/child</b></td><td>
+    my selections will appear among their school recommendations so we have a better chance of a "match"</td>
 </table>
 
 ### **(Students)** Share Shortlist with Parents
