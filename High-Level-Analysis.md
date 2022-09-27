@@ -78,12 +78,12 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
     so that I always have choices, whether I know what to search for or not</td>
     </tr>
     <tr><td>2</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
-    provide a simple view of each High School</b></td><td>
-    so I can make quick judgements</td>
-    </tr>
-    <tr><td>3</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     let me choose a subset of High School features/dimensions</b></td><td>
     so that my simplified view shows me what I'm interested in</td>
+    </tr>
+    <tr><td>3</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
+    provide a simple view of each High School</b></td><td>
+    so I can make quick judgements</td>
     </tr>
     <tr><td>4</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     provide a detailed view of each High School</b></td><td>
@@ -97,9 +97,9 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
     "learn" from my choices</b></td><td>
     so I know that Shortlist and I are on the same page</td>
     </tr>
-    <tr><td>7</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
-    share my preferred schools to my child</b></td><td>
-    my selections will appear among his school recommendations so he could take a look</td>
+    <tr><td>7</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
+    share my preferred schools to my parent/child</b></td><td>
+    my selections will appear among their school recommendations so we have a better chance of a "match"</td>
 </table>
 
 ### **(Parent & Student)** Categorize recommended High Schools as "rejected," "shortlist1," "shortlist2," "shortlist3"
