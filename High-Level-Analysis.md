@@ -89,14 +89,6 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
     so that I can break ties more easily</td>
     </tr>
     <tr><td>5</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
-    combine data from multiple sources</b></td><td>
-    so that I don't have to search in multiple places</td>
-    </tr>
-    <tr><td>6</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
-    "learn" from my choices</b></td><td>
-    so I know that Shortlist and I are on the same page</td>
-    </tr>
-    <tr><td>7</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     share my preferred schools to my parent/child</b></td><td>
     my selections will appear among their school recommendations so we have a better chance of a "match"</td>
 </table>
@@ -162,4 +154,17 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
     <tr><td>2</td><td> As an admin,</td><td>I want to monitor</td><td><b>suspicious user activities (offensive posts/chats/contents) by following the website's terms & privacy policy</b></td><td>
     so that able to maintain the terms of use and prevent internet harassment/cyberbullying</td></tr>
     
+</table>
+
+### (System) Data management / Algorithm
+<table>
+    <tr><td>ID</td><td>Persona</td><td colspan="2" align="center">Need</td><td>So...</td></tr>
+    <tr><td>5</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
+    combine data from multiple sources</b></td><td>
+    so that I don't have to search in multiple places</td>
+    </tr>
+    <tr><td>6</td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
+    "learn" from my choices</b></td><td>
+    so I know that Shortlist and I are on the same page</td>
+    </tr>
 </table>
