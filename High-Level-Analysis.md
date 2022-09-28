@@ -12,6 +12,7 @@ This persona consists of parents and guardians of middle-school aged students wh
 2. Categorize recommended High Schools as "rejected," "shortlist1," "shortlist2," "shortlist3"
 3. Forum with other parents
 4. Account registration & management
+5. Recommend Chosen Schools to Students
 
 ### Student
 
