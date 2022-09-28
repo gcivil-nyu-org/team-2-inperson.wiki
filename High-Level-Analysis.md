@@ -36,7 +36,7 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
 
 ### **(Parent & Student)** View personalized recommendations of High Schools
 
-![epic-activity-diagam](https://user-images.githubusercontent.com/13296034/192873807-2189cb15-dc6e-4a76-804a-3d8cb467d068.png)
+![epic-activity-diagam](https://user-images.githubusercontent.com/67714084/192875289-ea03a89c-2c14-42af-a8ff-294fb9d492be.png)
 
 <table>
     <tr><td>ID</td><td>Persona</td><td colspan="2" align="center">Need</td><td>So...</td></tr>
