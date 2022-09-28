@@ -34,41 +34,6 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
 
 ## Epics
 
-### **(Parents)** Account Registration and Management
-
-<table>
-    <tr><td>ID</td><td>Persona</td><td colspan="2" align="center">Need</td><td>So...</td></tr>
-    <tr><td>1</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
-    let me create an account by providing an email and password</b></td><td>
-    </tr>
-    <tr><td>2</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
-    let me log into my account with my email address and password</b></td><td>
-    </tr>
-    <tr><td>3</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
-    let me recover my account using the email address I provided</b></td><td>
-    </tr>
-    <tr><td>4</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
-    let me modify my account profile</b></td><td>
-    I can use personal nickname and profile photo to show my personality</td>
-    </tr>
-    <tr><td>5</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
-    keep track of my school quality priorities</b></td><td>
-    Shortlist will be able to pick the best fit school according to my selection</td>
-    </tr>
-    <tr><td>6</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
-    let me verify my guardian status for my account</b></td><td>
-    I will gain my access to app feature that is not available for minors like the discussion forum</td>
-</table>
-
-### **(Parents)** Forum to Chat with Other Parents
-
-<table>
-    <tr><td>ID</td><td>Persona</td><td colspan="2" align="center">Need</td><td>So...</td></tr>
-    <tr><td>1</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
-    Let me join the forum together with other parents</b></td><td>
-    I could share and obtain valuable information about different high schools</td>
-</table>
-
 ### **(Parent & Student)** View personalized recommendations of High Schools
 
 ![epic-activity-diagam](https://user-images.githubusercontent.com/13296034/192873147-60de0c35-2ef1-42f6-ba83-6c7d0a9a3f6a.png)
@@ -103,6 +68,41 @@ A shortlist support analyst (Human Support) is responsible for monitoring the sy
     </tr><tr><td><a href="https://github.com/gcivil-nyu-org/team-2-inperson/issues/6">#6</a></td><td> As a student/parent,</td><td>I want Shortlist to</td><td><b>
     let me manage the name/icons/colors of these lists</b></td><td>
     so that I can visually identify which list is for which purpose</td>
+</table>
+
+### **(Parents)** Account Registration and Management
+
+<table>
+    <tr><td>ID</td><td>Persona</td><td colspan="2" align="center">Need</td><td>So...</td></tr>
+    <tr><td>1</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
+    let me create an account by providing an email and password</b></td><td>
+    </tr>
+    <tr><td>2</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
+    let me log into my account with my email address and password</b></td><td>
+    </tr>
+    <tr><td>3</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
+    let me recover my account using the email address I provided</b></td><td>
+    </tr>
+    <tr><td>4</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
+    let me modify my account profile</b></td><td>
+    I can use personal nickname and profile photo to show my personality</td>
+    </tr>
+    <tr><td>5</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
+    keep track of my school quality priorities</b></td><td>
+    Shortlist will be able to pick the best fit school according to my selection</td>
+    </tr>
+    <tr><td>6</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
+    let me verify my guardian status for my account</b></td><td>
+    I will gain my access to app feature that is not available for minors like the discussion forum</td>
+</table>
+
+### **(Parents)** Forum to Chat with Other Parents
+
+<table>
+    <tr><td>ID</td><td>Persona</td><td colspan="2" align="center">Need</td><td>So...</td></tr>
+    <tr><td>1</td><td> As a parent,</td><td>I want Shortlist to</td><td><b>
+    Let me join the forum together with other parents</b></td><td>
+    I could share and obtain valuable information about different high schools</td>
 </table>
 
 ### **(Parents)** Recommend Chosen Schools to Students
