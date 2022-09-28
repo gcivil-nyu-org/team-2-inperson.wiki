@@ -6,7 +6,7 @@
 ##  Personas
 ### Parent (or Guardian)
 
-Parents and guardians of middle-school aged students who are looking to make a decision on what high schools their kids should apply to. They can use Shortlist to:
+This persona consists of parents and guardians of middle-school aged students who are looking to make a decision on what high schools their kids should apply to. They can use Shortlist to:
 
 1. View personalized recommendations of High Schools (based on their own prior choices)
 2. Categorize recommended High Schools as "rejected," "shortlist1," "shortlist2," "shortlist3"
