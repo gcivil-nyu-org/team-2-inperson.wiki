@@ -4,19 +4,45 @@
 ![epic-activity-diagam](https://user-images.githubusercontent.com/13296034/192878793-4143d4fe-c063-41e9-9072-e807889a9cf8.png)
 
 # Sequence Diagrams
-### Parent/Guardian Account Registration & Verification #27 #37
-<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/1-%2327%20%2337%20Parent%20Account%20Registration.png" width="600"/>
+## Listed Priority Wise [high to low]
+### View Personalized Recommendations of High Schools [#3](https://github.com/gcivil-nyu-org/team-2-inperson/issues/3) 
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%233-View-Personalized-Recommendations-of-High-Schools.png" alt="view-personalized-recommendations-of-high-schools-uml" width="600"/>
 
-### Invite Student
-<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/2-%2337%20Invite%20Student.png" width="600"/>
+### Students-Parents Categorize High Schools [#29](https://github.com/gcivil-nyu-org/team-2-inperson/issues/29) 
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%2329-Students-Parents-Categorize-High-Schools.png" alt="categorize-school-lists-uml" width="600"/>
 
-### Student Account Registration 
-<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/3-%2327%20%2337%20Student%20Account%20Registration.png" width="600"/>
+### Parent/Guardian Account Registration & Verification [#27](https://github.com/gcivil-nyu-org/team-2-inperson/issues/27) [#37](https://github.com/gcivil-nyu-org/team-2-inperson/issues/37)
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/1-%2327%20%2337%20Parent%20Account%20Registration.png" alt="parent-guardian-registration-verification-uml" width="600"/>
 
-### User Account Login
-<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/4-%2337%20User%20Account%20Login.png" width="600"/>
+### Invite Student [#37](https://github.com/gcivil-nyu-org/team-2-inperson/issues/37)
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/2-%2337%20Invite%20Student.png" alt="invite-student-uml" width="600"/>
 
-### User Account Recovery
-<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/5-%2337%20User%20Account%20Recovery.png" width="600"/>
+### Student Account Registration [#27](https://github.com/gcivil-nyu-org/team-2-inperson/issues/27) [#37](https://github.com/gcivil-nyu-org/team-2-inperson/issues/37)
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/3-%2327%20%2337%20Student%20Account%20Registration.png" alt="student-account-registration-uml" width="600"/>
+
+### User Account Login [#37](https://github.com/gcivil-nyu-org/team-2-inperson/issues/37)
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/4-%2337%20User%20Account%20Login.png" alt="user-account-login-uml" width="600"/>
+
+### User Account Recovery [#37](https://github.com/gcivil-nyu-org/team-2-inperson/issues/37)
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/5-%2337%20User%20Account%20Recovery.png" alt="user-account-recovery" width="600"/>
+
+### User Account Management [#27](https://github.com/gcivil-nyu-org/team-2-inperson/issues/27) [#37](https://github.com/gcivil-nyu-org/team-2-inperson/issues/37)
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/6-%2327%20%2337%20User%20Account%20Management.png" alt="user-account-management" width="600"/>
+
+### Students Share ShortLists  [#7](https://github.com/gcivil-nyu-org/team-2-inperson/issues/7) 
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%237-Students-Share-ShortLists-UML.png" alt="students-share-shortLists-uml" width="600"/>
+
+### Parents Recommend High Schools  [#53](https://github.com/gcivil-nyu-org/team-2-inperson/issues/53) 
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%2353-Parents-Recommend-High-Schools-UML.png" alt="parents-recommend-high-schools-uml" width="600"/>
+
+### Admin as Superuser [#26](https://github.com/gcivil-nyu-org/team-2-inperson/issues/26) 
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%2326-Admin-as-Superuser.png" alt="admin-as-superuser-uml" width="600"/>
+
+
+
+
+
+
+
 
 
