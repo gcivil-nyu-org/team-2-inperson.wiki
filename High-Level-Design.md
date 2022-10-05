@@ -9,7 +9,7 @@
 <img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%233-View-Personalized-Recommendations-of-High-Schools.png" alt="view-personalized-recommendations-of-high-schools-uml" width="600"/>
 
 ### Students-Parents Categorize High Schools [#29](https://github.com/gcivil-nyu-org/team-2-inperson/issues/29) 
-<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%2329-Students-Parents-Categorize-High-Schools.png" alt="categorize-school-lists-uml" width="600"/>
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%2329-Students-Parents-Categorize-High-Schools-UML.png" alt="categorize-school-lists-uml" width="600"/>
 
 ### Parent/Guardian Account Registration & Verification [#27](https://github.com/gcivil-nyu-org/team-2-inperson/issues/27) [#37](https://github.com/gcivil-nyu-org/team-2-inperson/issues/37)
 <img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/1-%2327%20%2337%20Parent%20Account%20Registration.png" alt="parent-guardian-registration-verification-uml" width="600"/>
@@ -30,7 +30,7 @@
 <img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/6-%2327%20%2337%20User%20Account%20Management.png" alt="user-account-management" width="600"/>
 
 ### Students Share ShortLists  [#7](https://github.com/gcivil-nyu-org/team-2-inperson/issues/7) 
-<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%237-Students-Share-ShortLists-UML.png" alt="students-share-shortLists-uml" width="600"/>
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%237-Students-Share-Short-Lists-UML.png" alt="students-share-shortLists-uml" width="600"/>
 
 ### Parents Recommend High Schools  [#53](https://github.com/gcivil-nyu-org/team-2-inperson/issues/53) 
 <img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%2353-Parents-Recommend-High-Schools-UML.png" alt="parents-recommend-high-schools-uml" width="600"/>
