@@ -1,3 +1,10 @@
+# Deployment Diagrams
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/deploy/Shortlist%20Deployment.png" alt="shortlist-deployment-diagram" width="600"/>
+
+# Activity Diagram
+### View School Recommendations [#3](https://github.com/gcivil-nyu-org/team-2-inperson/issues/3)
+<img src="https://user-images.githubusercontent.com/67714084/192876158-6efb6cbd-1113-4888-bc4c-8e8232283947.png" alt="view-school-recommendations-uml" width="600"/>
+
 # Sequence Diagrams
 ## Listed Priority Wise [high to low]
 ### View Personalized Recommendations of High Schools [#3](https://github.com/gcivil-nyu-org/team-2-inperson/issues/3) 
