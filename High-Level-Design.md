@@ -30,6 +30,10 @@
 ### Parents Recommend High Schools  [#53](https://github.com/gcivil-nyu-org/team-2-inperson/issues/53) 
 <img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%2353-Parents-Recommend-High-Schools-UML.png" alt="parents-recommend-high-schools-uml" width="600"/>
 
+### Student-Parent Discussion [#8](https://github.com/gcivil-nyu-org/team-2-inperson/issues/8) 
+<img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%238-Student-Parent-Discussion-UML.png" alt="student-parent-discussion-uml" width="600"/>
+
+
 ### Admin as Superuser [#26](https://github.com/gcivil-nyu-org/team-2-inperson/issues/26) 
 <img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%2326-Admin-as-Superuser.png" alt="admin-as-superuser-uml" width="600"/>
 
