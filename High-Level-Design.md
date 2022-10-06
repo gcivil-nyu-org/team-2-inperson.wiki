@@ -11,6 +11,7 @@
 <img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%233-View-Personalized-Recommendations-of-High-Schools.png" alt="view-personalized-recommendations-of-high-schools-uml" width="600"/>
 
 ### Students-Parents Categorize High Schools [#29](https://github.com/gcivil-nyu-org/team-2-inperson/issues/29) 
+![student-parent-categorize-sequence](https://user-images.githubusercontent.com/13296034/194426858-4cf268b7-cb18-40f5-99b3-f8ebf1500a31.png)
 <img src="https://github.com/gcivil-nyu-org/team-2-inperson/blob/develop/docs/design/%2329-Students-Parents-Categorize-High-Schools-UML.png" alt="categorize-school-lists-uml" width="600"/>
 
 ### Parent/Guardian Account Registration & Verification [#27](https://github.com/gcivil-nyu-org/team-2-inperson/issues/27) [#37](https://github.com/gcivil-nyu-org/team-2-inperson/issues/37)
